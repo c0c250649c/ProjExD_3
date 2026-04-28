@@ -154,7 +154,8 @@ class Score:    # 追加機能01
     """
     def __init__(self):
         """
-         スコアを初期化する"""
+         スコアを初期化する
+        """
         self.fonto = pg.font.SysFont(None, 30)
         self.color = (0, 0, 225)
         self.score = 0
